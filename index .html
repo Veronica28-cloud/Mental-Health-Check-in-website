@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Mental Health Check-in</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h2>Mental Health Check-in</h2>
+
+  <div id="auth">
+    <input type="email" id="email" placeholder="Email">
+    <input type="password" id="password" placeholder="Password">
+    <button onclick="signUp()">Sign Up</button>
+    <button onclick="login()">Login</button>
+  </div>
+
+  <div id="moodSection" style="display:none;">
+    <h3>How are you feeling today?</h3>
+    <select id="mood">
+      <option>Happy</option>
+      <option>Okay</option>
+      <option>Sad</option>
+      <option>Anxious</option>
+      <option>Angry</option>
+    </select>
+    <button onclick="saveMood()">Submit</button>
+    <p id="aiResponse"></p>
+  </div>
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-auth-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-firestore-compat.js"></script>
+
+  <script src="app.js"></script>
+</body>
+</html>
